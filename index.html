@@ -26,14 +26,14 @@
         </div>
 
         <div class="main">
-            <div class="bem-vindo">
+            <div class="bem-vindo" id="bem-vindo">
             <h1>Boas-vindas à Wikipédia,</h1>
             <p>a enciclopédia livre que todos podem editar.</p>
             </div>
 
             <div class="bar"></div>
 
-            <div class="sobre-wikipedia">
+            <div class="sobre-wikipedia" id="sobre-wikipedia">
                 <h2>Sobre a Wikipédia</h2>
                 <p>A Wikipédia é um projeto de enciclopédia colaborativa, universal e multilíngue estabelecido na internet sob o princípio wiki. Tem como propósito fornecer um conteúdo livre, objetivo e verificável, que todos possam editar e melhorar. O projeto é definido pelos princípios fundadores e o conteúdo é disponibilizado sob a licença Creative Commons BY-SA e pode ser reutilizado sob a mesma licença, desde que respeitando os termos de uso. Todos podem publicar conteúdo on-line desde que criem uma conta e sigam as regras básicas, como verificabilidade ou notoriedade.</p>
                 <p>Todos os editores da Wikipédia são voluntários e integram uma comunidade colaborativa, sem um líder, onde coordenam esforços em projetos temáticos e espaços de discussão. Dentre as várias páginas de ajuda à disposição, estão as que explicam como criar um artigo ou editar um artigo. Em caso de dúvidas, não hesite em perguntar. Debates e comentários sobre os artigos são bem-vindos. As páginas de discussão servem para centralizar reflexões e avaliações sobre como melhorar o conteúdo da Wikipédia.</p>
@@ -41,7 +41,7 @@
 
             <div class="bar"></div>
 
-            <div class="imagem-do-dia">
+            <div class="imagem-do-dia" id="imagem-do-dia">
                 <h2> Imagem do dia</h2>
                 <figure>
                     <img src="assets/images/imagem-do-dia-aurora.png" width="400" alt="Aurora boreal durante o pico da chuva de meteoros das Perseidas, fotografada na praia de Norderney, Alemanha."/>
@@ -53,31 +53,26 @@
         <div class="anchors">
             <h2>Neste Artigo</h2>
             <ul>
-                <li><a href="bem-vindo">Boas-vindas à Wikipédia</a></li>
-                <li><a href="sobre-wikipedia">Sobre a Wikipédia</a></li>
-                <li><a href="imagem-do-dia">Imagem do dia</a></li>
+                <li><a href="#bem-vindo">Boas-vindas à Wikipédia</a></li>
+                <li><a href="#sobre-wikipedia">Sobre a Wikipédia</a></li>
+                <li><a href="#imagem-do-dia">Imagem do dia</a></li>
             </ul>
         </div>
     </div>
 
     <div class="footer">
-        <div>
+        <div class="footer-text">
         <i> Esta página foi editada pela última vez em 18 de abril de 2026, às 17h41min. A página foi renderizada com Parsoid.</i>
         <i>Este texto é disponibilizado nos termos da licença Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0) da Creative Commons; pode estar sujeito a condições adicionais. Para mais detalhes, consulte as condições de utilização.</i>
         </div>
-        <div>
-            <table>
-                <tr>
-                    <td>
-                        <figure>
-                            <img src="assets/images/wikimedia-button.png" width="100"/>
-                        </figure>
-                    </td>
-                    <td>
-                        <figure><img src="assets/images/poweredby-mediawiki.png" width="100"/>
-                        </figure>
-                    </td>
-                </tr>
+        <div class="footer-figures">
+            <figure>
+                <img src="assets/images/wikimedia-button.png" width="100"/>
+            </figure>
+            <figure>
+                <img src="assets/images/poweredby-mediawiki.png" width="100"/>
+            </figure>
+        </div>
     </div>
 </body>
 </html>
