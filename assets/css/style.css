@@ -37,11 +37,12 @@ a { color:blue; text-decoration: none;}
 }
 .footer-figures {
     display: flex;
-    gap: 20px;
+    gap: 20px;    
 }
-.footer-figures figure {
-    margin: 0;
-    padding-right: 20px;
+.footer-figures figure img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 .anchors {
     border-left: solid 1px #cdcdcd;
@@ -50,11 +51,26 @@ a { color:blue; text-decoration: none;}
 .sidebar {
     border-right: solid 1px #cdcdcd;
 }
-figure {
+.imagem-do-dia figure {
+    width: fit-content;
+    height: fit-content;
+    object-fit: scale-down;
+    object-position: 50% 50%;
+    padding: 5px;
     text-align: center;
-    width: auto;
-    height: auto;
+    font-size: 10px;    
 }
 .bem-vindo {
     text-align: center;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 5px 2px 5px gray;
+    margin-bottom: 10px;
+}
+figcaption {
+    max-width: 100%;
+    text-align: right;    
 }
