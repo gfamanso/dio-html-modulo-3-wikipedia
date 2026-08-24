@@ -70,9 +70,10 @@ figure {
 .bem-vindo {
     text-align: center;
 }
-img imagem-a-odisseia, imagem-peaky-blinders {
+#imagem-a-odisseia, 
+#imagem-peaky-blinders {
     max-width: 100%;
-    height: 100%;
+    height: auto;
     box-shadow: 5px 2px 5px gray;
     margin-bottom: 10px;
     position: absolute;
@@ -93,6 +94,8 @@ p {
     border: 5px;
     width: fit-content;
     height: fit-content;
+    display: flex;
+    flex-direction: column;
     justify-content: space-evenly;
     flex-direction: column;
     line-height: 30px;
