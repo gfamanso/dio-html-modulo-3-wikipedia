@@ -3,20 +3,17 @@ body, html {
     padding: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-ul { list-style: none; padding-left: 5px; }
 a { color:blue; text-decoration: none;}
 .bar {
     background-color: #f9f9fb;
     padding:15px;
     border-top: solid 1px #cdcdcd;
     border-bottom: solid 1px #cdcdcd;
-    list-style-type: circle;
     margin: 30px;
 }
 .content {
     max-width: 1440px;
     margin: auto;
-    grid-gap: 3rem;
     display: grid;
     gap: 3rem;
     grid-template-areas: "sidebar main anchors";
@@ -24,7 +21,66 @@ a { color:blue; text-decoration: none;}
     padding-left: 1rem;
     padding-right: 1rem;
 }
-.footer {
+.sidebar {
+    border-right: solid 1px #cdcdcd;
+    position: sticky;
+    top: 20px;
+    align-self: start;
+}
+.bem-vindo {
+    text-align: center;
+}
+.container-poster {
+    width: 400px;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 5px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.container-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 5px 2px 5px gray;
+}
+
+.container-poster figcaption {
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+    box-sizing: border-box;
+}
+p {
+    margin: 10px;
+    padding: 10px;
+    text-align: justify;
+    text-indent: 50px;
+}
+.anchors {
+    border-left: solid 1px #cdcdcd;
+    padding-left: 15px;
+    position: sticky;
+    top: 0;
+    align-self: start;
+}
+
+.elenco {
+    width: fit-content;
+    line-height: 30px;
+    text-align: justify;
+}
+.elenco ul {
+    list-style: disc;
+    padding-left: 40px;
+}
+.sidebar ul,
+.anchors ul {
+    list-style: none;
+    padding-left: 5px;
+}
+footer {
     min-height: 100px;
     border-top: solid 1px #cdcdcd;
     font-size: 12px;
@@ -45,59 +101,4 @@ a { color:blue; text-decoration: none;}
     max-width: 100%;
     height: auto;
     display: block;
-}
-.anchors {
-    border-left: solid 1px #cdcdcd;
-    padding-left: 15px;
-    position: sticky;
-    top: 0;
-    right: 0;
-}
-.sidebar {
-    border-right: solid 1px #cdcdcd;
-}
-figure {
-    width: fit-content;
-    height: fit-content;
-    object-fit: scale-down;
-    object-position: 50% 50%;
-    padding: 5px;
-    text-align: center;
-    font-size: 10px;
-    position: relative;
-    justify-content: space-evenly;
-}
-.bem-vindo {
-    text-align: center;
-}
-#imagem-a-odisseia, 
-#imagem-peaky-blinders {
-    max-width: 100%;
-    height: auto;
-    box-shadow: 5px 2px 5px gray;
-    margin-bottom: 10px;
-    position: absolute;
-}
-figcaption {
-    max-width: 100%;
-    text-align: center;
-}
-
-p {
-    margin: 10px;
-    padding: 10px;
-    text-align: justify;
-    text-indent: 50px;
-}
-
-.elenco {
-    border: 5px;
-    width: fit-content;
-    height: fit-content;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    flex-direction: column;
-    line-height: 30px;
-    text-align: justify;
 }
